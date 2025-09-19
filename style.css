@@ -1,0 +1,123 @@
+/* BODY THEME */
+body {
+    font-family: 'Comic Sans MS', sans-serif;
+    background-color: #a3d2f7; /* Light sky blue */
+    color: #0b3d91; /* Dark blue text */
+    margin: 0;
+    padding: 20px;
+}
+
+/* HEADINGS */
+h2, h3 {
+    color: #0b3d91; /* Doraemon blue */
+    text-align: center;
+    text-shadow: 1px 1px #fff;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff; /* White background for table */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* TABLE HEAD */
+thead th {
+    background-color: #0b3d91; /* Doraemon blue */
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+}
+
+/* TABLE BODY */
+tbody td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* STRIPED ROWS */
+tbody tr:nth-child(even) {
+    background-color: #e6f0fa; /* Light blue stripe */
+}
+
+/* HOVER EFFECT */
+tbody tr:hover {
+    background-color: #f7d6d0; /* Light red hover */
+}
+
+/* BUTTONS */
+button {
+    background-color: #e60026; /* Doraemon red */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff4d6d; /* Lighter red on hover */
+}
+
+/* ADD BUTTON */
+#btn-add-enrollment {
+    background-color: #0b3d91; /* Doraemon blue */
+    margin-bottom: 15px;
+}
+
+#btn-add-enrollment:hover {
+    background-color: #3e5cb8;
+}
+
+/* MODAL STYLING */
+#formModal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+#formModalBody {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* INPUT FIELDS */
+input[type="text"], input[type="date"] {
+    width: 100%;
+    padding: 6px 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* EDIT/DELETE BUTTONS */
+.btn-edit {
+    background-color: #f0ad4e; /* Yellow-orange */
+}
+
+.btn-edit:hover {
+    background-color: #ffc870;
+}
+
+.btn-delete {
+    background-color: #d9534f; /* Red */
+}
+
+.btn-delete:hover {
+    background-color: #ff6b6b;
+}
